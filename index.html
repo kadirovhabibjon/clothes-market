@@ -8,7 +8,6 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
   </head>
   <body>
-    <!-- Asosiy konteyner -->
     <div id="app">
       <header class="header">
         <h1 class="header__title">Mini Marketplace</h1>
@@ -16,21 +15,16 @@
       </header>
 
       <main class="main-container">
-        <!-- Products bo'limi - Vanilla JS bilan boshqariladi -->
         <section class="products-section" aria-label="Mahsulotlar ro'yxati">
           <h2 class="section-title">Mahsulotlar</h2>
           <div id="products-container" class="products-grid">
-            <!-- Mahsulotlar Vanilla JS orqali yuklanadi -->
             <div class="loading">Yuklanmoqda...</div>
           </div>
         </section>
 
-        <!-- Cart bo'limi - React bilan boshqariladi -->
         <aside class="cart-section" aria-label="Savat">
           <h2 class="section-title">Savat</h2>
-          <div id="cart-root">
-            <!-- React Cart komponenti bu yerga mount bo'ladi -->
-          </div>
+          <div id="cart-root"></div>
         </aside>
       </main>
 
