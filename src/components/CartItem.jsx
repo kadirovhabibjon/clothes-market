@@ -9,7 +9,8 @@ function CartItem({ item, onIncrease, onDecrease, onRemove }) {
         setIsAnimating(false);
       }, 300);
       
-      return () => clearTimeout(timer);
+      return () => clear
+      Timeout(timer);
     }
   }, [isAnimating]);
   

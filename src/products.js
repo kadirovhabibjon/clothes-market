@@ -10,6 +10,7 @@ function getCartFromStorage() {
   }
 }
 
+
 function saveCartToStorage(cart) {
   try {
     localStorage.setItem(CART_KEY, JSON.stringify(cart));

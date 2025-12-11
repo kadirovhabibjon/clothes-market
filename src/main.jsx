@@ -10,6 +10,7 @@ function mountReactApp() {
     const root = createRoot(cartRoot);
     root.render(<App />);
   }
+  
 }
 
 if (document.readyState === 'loading') {
